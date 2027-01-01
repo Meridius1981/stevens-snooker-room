@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Steven's Snooker Room \u00b7 Riley Heritage",
+  "short_name": "Snooker Room",
+  "description": "Private snooker scoreboard",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#103b2c",
+  "theme_color": "#103b2c",
+  "orientation": "any",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
